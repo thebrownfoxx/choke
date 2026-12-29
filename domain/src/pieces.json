@@ -4,13 +4,13 @@
     "points": 1,
     "moves": [
       {
-        "type": "delta",
-        "delta": [0, 1],
+        "type": "offset",
+        "offset": [0, 1],
         "can_capture": false
       },
       {
-        "type": "delta",
-        "delta": [1, 1],
+        "type": "offset",
+        "offset": [1, 1],
         "reflect": ["horizontal"],
         "requires_capture": true
       },
@@ -28,9 +28,9 @@
     "points": 5,
     "moves": [
       {
-        "type": "delta",
-        "delta": [1, 0],
-        "scaled": true,
+        "type": "offset",
+        "offset": [1, 0],
+        "scale": true,
         "reflect": ["horizontal", "vertical"]
       }
     ]
@@ -40,13 +40,13 @@
     "points": 3,
     "moves": [
       {
-        "type": "delta",
-        "delta": [1, 2],
+        "type": "offset",
+        "offset": [1, 2],
         "reflect": ["horizontal", "vertical"]
       },
       {
-        "type": "delta",
-        "delta": [2, 1],
+        "type": "offset",
+        "offset": [2, 1],
         "reflect": ["horizontal", "vertical"]
       }
     ]
@@ -56,10 +56,10 @@
     "points": 3,
     "moves": [
       {
-        "type": "delta",
-        "delta": [1, 1],
+        "type": "offset",
+        "offset": [1, 1],
         "reflect": ["horizontal", "vertical"],
-        "scaled": true
+        "scale": true
       }
     ]
   },
@@ -68,16 +68,16 @@
     "points": 9,
     "moves": [
       {
-        "type": "delta",
-        "delta": [1, 0],
+        "type": "offset",
+        "offset": [1, 0],
         "reflect": ["horizontal", "vertical"],
-        "scaled": true
+        "scale": true
       },
       {
-        "type": "delta",
-        "delta": [1, 1],
+        "type": "offset",
+        "offset": [1, 1],
         "reflect": ["horizontal", "vertical"],
-        "scaled": true
+        "scale": true
       }
     ]
   },
@@ -86,13 +86,13 @@
     "objective": true,
     "moves": [
       {
-        "type": "delta",
-        "delta": [1, 0],
+        "type": "offset",
+        "offset": [1, 0],
         "reflect": ["horizontal", "vertical"]
       },
       {
-        "type": "delta",
-        "delta": [1, 1],
+        "type": "offset",
+        "offset": [1, 1],
         "reflect": ["horizontal", "vertical"]
       },
       {

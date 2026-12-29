@@ -1,0 +1,104 @@
+[
+  {
+    "id": "pawn",
+    "points": 1,
+    "moves": [
+      {
+        "type": "delta",
+        "delta": [0, 1],
+        "can_capture": false
+      },
+      {
+        "type": "delta",
+        "delta": [1, 1],
+        "reflect": ["horizontal"],
+        "requires_capture": true
+      },
+      {
+        "type": "en_passant"
+      },
+      {
+        "type": "double_push"
+      }
+    ],
+    "promotion_targets": ["rook", "knight", "bishop", "queen"]
+  },
+  {
+    "id": "rook",
+    "points": 5,
+    "moves": [
+      {
+        "type": "delta",
+        "delta": [1, 0],
+        "scaled": true,
+        "reflect": ["horizontal", "vertical"]
+      }
+    ]
+  },
+  {
+    "id": "knight",
+    "points": 3,
+    "moves": [
+      {
+        "type": "delta",
+        "delta": [1, 2],
+        "reflect": ["horizontal", "vertical"]
+      },
+      {
+        "type": "delta",
+        "delta": [2, 1],
+        "reflect": ["horizontal", "vertical"]
+      }
+    ]
+  },
+  {
+    "id": "bishop",
+    "points": 3,
+    "moves": [
+      {
+        "type": "delta",
+        "delta": [1, 1],
+        "reflect": ["horizontal", "vertical"],
+        "scaled": true
+      }
+    ]
+  },
+  {
+    "id": "queen",
+    "points": 9,
+    "moves": [
+      {
+        "type": "delta",
+        "delta": [1, 0],
+        "reflect": ["horizontal", "vertical"],
+        "scaled": true
+      },
+      {
+        "type": "delta",
+        "delta": [1, 1],
+        "reflect": ["horizontal", "vertical"],
+        "scaled": true
+      }
+    ]
+  },
+  {
+    "id": "king",
+    "objective": true,
+    "moves": [
+      {
+        "type": "delta",
+        "delta": [1, 0],
+        "reflect": ["horizontal", "vertical"]
+      },
+      {
+        "type": "delta",
+        "delta": [1, 1],
+        "reflect": ["horizontal", "vertical"]
+      },
+      {
+        "type": "castle",
+        "castle_with": "rook"
+      }
+    ]
+  }
+]
